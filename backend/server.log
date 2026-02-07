@@ -1,0 +1,23 @@
+
+> backend@1.0.0 start
+> node server.js
+
+{"level":30,"time":1770506399716,"pid":11637,"hostname":"devbox","msg":"Server listening at http://127.0.0.1:3001"}
+{"level":30,"time":1770506399716,"pid":11637,"hostname":"devbox","msg":"Server listening at http://192.168.0.2:3001"}
+{"level":30,"time":1770506407573,"pid":11637,"hostname":"devbox","reqId":"req-1","req":{"method":"OPTIONS","url":"/api/stats","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43132},"msg":"incoming request"}
+{"level":30,"time":1770506407578,"pid":11637,"hostname":"devbox","reqId":"req-1","res":{"statusCode":204},"responseTime":4.7723719999194145,"msg":"request completed"}
+{"level":30,"time":1770506407579,"pid":11637,"hostname":"devbox","reqId":"req-2","req":{"method":"GET","url":"/api/stats","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43132},"msg":"incoming request"}
+{"level":30,"time":1770506407581,"pid":11637,"hostname":"devbox","reqId":"req-3","req":{"method":"OPTIONS","url":"/api/stats","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43140},"msg":"incoming request"}
+{"level":30,"time":1770506407582,"pid":11637,"hostname":"devbox","reqId":"req-3","res":{"statusCode":204},"responseTime":0.6425540000200272,"msg":"request completed"}
+{"level":30,"time":1770506407583,"pid":11637,"hostname":"devbox","reqId":"req-2","res":{"statusCode":200},"responseTime":4.0239350001793355,"msg":"request completed"}
+{"level":30,"time":1770506407588,"pid":11637,"hostname":"devbox","reqId":"req-4","req":{"method":"GET","url":"/api/stats","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43140},"msg":"incoming request"}
+{"level":30,"time":1770506407592,"pid":11637,"hostname":"devbox","reqId":"req-4","res":{"statusCode":200},"responseTime":3.899295999901369,"msg":"request completed"}
+{"level":30,"time":1770506407635,"pid":11637,"hostname":"devbox","reqId":"req-5","req":{"method":"OPTIONS","url":"/api/ai-insights","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43140},"msg":"incoming request"}
+{"level":30,"time":1770506407636,"pid":11637,"hostname":"devbox","reqId":"req-5","res":{"statusCode":204},"responseTime":0.5242459999863058,"msg":"request completed"}
+{"level":30,"time":1770506407636,"pid":11637,"hostname":"devbox","reqId":"req-6","req":{"method":"OPTIONS","url":"/api/ai-insights","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43132},"msg":"incoming request"}
+{"level":30,"time":1770506407636,"pid":11637,"hostname":"devbox","reqId":"req-6","res":{"statusCode":204},"responseTime":0.22893699980340898,"msg":"request completed"}
+{"level":30,"time":1770506407637,"pid":11637,"hostname":"devbox","reqId":"req-7","req":{"method":"GET","url":"/api/ai-insights","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43140},"msg":"incoming request"}
+{"level":30,"time":1770506407639,"pid":11637,"hostname":"devbox","reqId":"req-7","res":{"statusCode":200},"responseTime":2.4464469999074936,"msg":"request completed"}
+{"level":30,"time":1770506407640,"pid":11637,"hostname":"devbox","reqId":"req-8","req":{"method":"GET","url":"/api/ai-insights","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":43132},"msg":"incoming request"}
+{"level":30,"time":1770506407642,"pid":11637,"hostname":"devbox","reqId":"req-8","res":{"statusCode":200},"responseTime":1.4641309999860823,"msg":"request completed"}
+Terminated
